@@ -1,0 +1,20 @@
+android_app_import {
+    name: "Ntfy",
+    privileged: true,
+    presigned: true,
+    preprocessed: true,
+    optional_uses_libs: [
+        "androidx.window.extensions",
+        "androidx.window.sidecar",
+    ],
+    required: ["privapp_whitelist_io.heckel.ntfy.xml"],
+    system_ext_specific: true,
+    apk: "app-fdroid-release-signed.apk",
+}
+
+prebuilt_etc {
+    name: "privapp_whitelist_io.heckel.ntfy.xml",
+    system_ext_specific: true,
+    src: "privapp_whitelist_io.heckel.ntfy.xml",
+    relative_install_path: "permissions",
+}
