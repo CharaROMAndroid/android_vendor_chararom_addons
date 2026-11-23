@@ -4,5 +4,5 @@
     android:versionName="1.0">
     <overlay android:targetPackage="com.android.launcher3" android:category="android.theme.customization.navbar" android:priority="1"/>
 
-    <application android:label="OneUi" android:hasCode="false"/>
+    <application android:label="One UI" android:hasCode="false"/>
 </manifest>
