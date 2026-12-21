@@ -119,6 +119,9 @@ PRODUCT_PACKAGES += \
     ClockFontNinjasOverlay \
     ClockFontNokiaPureOverlay \
     ClockFontNothingDotHeadlineOverlay \
+    ClockFontOutfitOverlay \
+    ClockFontManropeOverlay \
+    ClockFontMPLUSRounded1cOverlay \
     ClockFontNunitoOverlay \
     ClockFontOneplusSansOverlay \
     ClockFontOneplusSlateOverlay \
@@ -177,6 +180,9 @@ PRODUCT_PACKAGES += \
     FontMercyOverlay\
     FontNokiaPureOverlay \
     FontNothingDotOverlay \
+    FontOutfitOverlay \
+    FontManropeOverlay \
+    FontMPLUSRounded1cOverlay \
     FontNunitoOverlay \
     FontOneplusSansOverlay \
     FontOneplusSlateOverlay \
