@@ -1440,4 +1440,66 @@
     <family customizationType="new-named-family" name="clock-varino">
         <font weight="400" style="normal">Varino.otf</font>
     </family>
+
+    <!-- Outfit -->
+    <family customizationType="new-named-family" name="outfit">
+        <font weight="300" style="normal">Outfit.ttf
+            <axis tag="wght" stylevalue="300"/>
+        </font>
+        <font weight="400" style="normal">Outfit.ttf
+            <axis tag="wght" stylevalue="400"/>
+        </font>
+        <font weight="500" style="normal">Outfit.ttf
+            <axis tag="wght" stylevalue="500"/>
+        </font>
+        <font weight="600" style="normal">Outfit.ttf
+            <axis tag="wght" stylevalue="600"/>
+        </font>
+        <font weight="700" style="normal">Outfit.ttf
+            <axis tag="wght" stylevalue="700"/>
+        </font>
+    </family>
+    <alias name="outfit-light" to="outfit" weight="300"/>
+    <alias name="outfit-regular" to="outfit" weight="400"/>
+    <alias name="outfit-medium" to="outfit" weight="500"/>
+    <alias name="outfit-semi-bold" to="outfit" weight="600"/>
+    <alias name="outfit-bold" to="outfit" weight="700"/>
+
+    <!-- Manrope -->
+    <family customizationType="new-named-family" name="manrope">
+        <font weight="300" style="normal">Manrope.ttf
+            <axis tag="wght" stylevalue="300"/>
+        </font>
+        <font weight="400" style="normal">Manrope.ttf
+            <axis tag="wght" stylevalue="400"/>
+        </font>
+        <font weight="500" style="normal">Manrope.ttf
+            <axis tag="wght" stylevalue="500"/>
+        </font>
+        <font weight="600" style="normal">Manrope.ttf
+            <axis tag="wght" stylevalue="600"/>
+        </font>
+        <font weight="700" style="normal">Manrope.ttf
+            <axis tag="wght" stylevalue="700"/>
+        </font>
+    </family>
+    <alias name="manrope-light" to="manrope" weight="300"/>
+    <alias name="manrope-regular" to="manrope" weight="400"/>
+    <alias name="manrope-medium" to="manrope" weight="500"/>
+    <alias name="manrope-semi-bold" to="manrope" weight="600"/>
+    <alias name="manrope-bold" to="manrope" weight="700"/>
+
+    <!-- M PLUS Rounded 1c -->
+    <family customizationType="new-named-family" name="mplusrounded1c">
+        <font weight="300" style="normal">MPLUSRounded1c-Light.ttf</font>
+        <font weight="400" style="normal">MPLUSRounded1c-Regular.ttf</font>
+        <font weight="500" style="normal">MPLUSRounded1c-Medium.ttf</font>
+        <font weight="700" style="normal">MPLUSRounded1c-Bold.ttf</font>
+    </family>
+    <alias name="mplusrounded1c-light" to="mplusrounded1c" weight="300"/>
+    <alias name="mplusrounded1c-regular" to="mplusrounded1c" weight="400"/>
+    <alias name="mplusrounded1c-medium" to="mplusrounded1c" weight="500"/>
+    <alias name="mplusrounded1c-semi-bold" to="mplusrounded1c" weight="600"/>
+    <alias name="mplusrounded1c-bold" to="mplusrounded1c" weight="700"/>
+
 </fonts-modification>
