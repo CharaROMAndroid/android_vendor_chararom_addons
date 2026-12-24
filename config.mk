@@ -205,19 +205,13 @@ PRODUCT_PACKAGES += \
     FontSurferOverlay \
     FontUbuntuOverlay
 
-# Navbar styles
+# Curated navbar styles; additional overlay sources remain in themes/navbar.
 PRODUCT_PACKAGES += \
     NavbarAndroidOverlay \
-    NavbarAsusOverlay \
-    NavbarDoraOverlay \
-    NavbarMotoLegacyOverlay \
-    NavbarMotoModernOverlay \
     NavbarNexusOverlay \
-    NavbarOldOverlay \
     NavbarOnePlusOverlay \
     NavbarOneUiOverlay \
-    NavbarSammyOverlay \
-    NavbarTecnoCamonOverlay
+    NavbarOldOverlay
 
 # Status bar logos
 PRODUCT_PACKAGES += \
