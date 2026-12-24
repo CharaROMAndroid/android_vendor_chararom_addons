@@ -1,0 +1,8 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.android.systemui.statusbar.logo.biohazard"
+    android:versionCode="1"
+    android:versionName="1.0">
+    <overlay android:targetPackage="com.android.systemui" android:category="android.theme.customization.statusbar_logo" android:priority="1"/>
+
+    <application android:label="@string/statusbar_logo_label" android:hasCode="false"/>
+</manifest>

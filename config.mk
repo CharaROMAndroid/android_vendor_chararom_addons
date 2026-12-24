@@ -219,6 +219,42 @@ PRODUCT_PACKAGES += \
     NavbarSammyOverlay \
     NavbarTecnoCamonOverlay
 
+# Status bar logos
+PRODUCT_PACKAGES += \
+    StatusbarLogoCrdroidOverlay \
+    StatusbarLogoAndroidOverlay \
+    StatusbarLogoAdidasOverlay \
+    StatusbarLogoAlienOverlay \
+    StatusbarLogoAppleOverlay \
+    StatusbarLogoAvengersOverlay \
+    StatusbarLogoBatmanOverlay \
+    StatusbarLogoBatmanTdkOverlay \
+    StatusbarLogoBeatsOverlay \
+    StatusbarLogoBiohazardOverlay \
+    StatusbarLogoBlackberryOverlay \
+    StatusbarLogoCannabisOverlay \
+    StatusbarLogoEmoticonCoolOverlay \
+    StatusbarLogoEmoticonDevilOverlay \
+    StatusbarLogoFireOverlay \
+    StatusbarLogoHeartOverlay \
+    StatusbarLogoNikeOverlay \
+    StatusbarLogoPacmanOverlay \
+    StatusbarLogoPumaOverlay \
+    StatusbarLogoRogOverlay \
+    StatusbarLogoSpidermanOverlay \
+    StatusbarLogoSupermanOverlay \
+    StatusbarLogoWindowsOverlay \
+    StatusbarLogoXboxOverlay \
+    StatusbarLogoGhostOverlay \
+    StatusbarLogoNinjaOverlay \
+    StatusbarLogoRobotOverlay \
+    StatusbarLogoIronmanOverlay \
+    StatusbarLogoCaptainAmericaOverlay \
+    StatusbarLogoFlashOverlay \
+    StatusbarLogoTuxOverlay \
+    StatusbarLogoUbuntuOverlay \
+    StatusbarLogoMintOverlay
+
 # Themes
 PRODUCT_PACKAGES += \
     AndroidBlackThemeOverlay
