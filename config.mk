@@ -205,7 +205,7 @@ PRODUCT_PACKAGES += \
     FontSurferOverlay \
     FontUbuntuOverlay
 
-# Curated navbar styles; additional overlay sources remain in themes/navbar.
+# Curated built-in navbar styles; downloadable styles live in NavBarIcons.
 PRODUCT_PACKAGES += \
     NavbarAndroidOverlay \
     NavbarNexusOverlay \
